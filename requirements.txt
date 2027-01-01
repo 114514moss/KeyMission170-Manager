@@ -1,0 +1,6 @@
+# KeyMission 170 本地网页管理器 — 运行依赖（Python 3.11+，已在 3.12 上实测）
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pillow>=10.0
+# 测试代码使用 websockets.connect(..., proxy=None)，该参数自 websockets 15.0 起提供
+websockets>=15.0

@@ -1,0 +1,25 @@
+# 运行时数据与备份（不应提交）
+data/
+backup/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.part
+*.tmp
+*.tmp-*
+*.log
+*.zip
+
+# 测试/静态检查缓存
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# 本地环境与工具/编辑器
+.env
+.idea/
+.vscode/
+.DS_Store
